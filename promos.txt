@@ -1,11 +1,56 @@
-PSA SENIOR 4 NERO + KIT POSV.;7;2026-11-27;2026-11-28;Black Days: 7 % de descuento
-PSA SENIOR 4 NERO + KIT POSV. Plan canje;7;2026-11-27;2026-11-28;Black Days: 7 % de descuento
-PSA S-1000 2 SM NERO + POSV.;7;2026-11-27;2026-11-28;Black Days: 7 % de descuento
-PSA S-1000 2 SM NERO + POSV. Plan canje;7;2026-11-27;2026-11-28;Black Days: 7 % de descuento
+PSA SENIOR 4 TERRA + KIT POSV.;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA SENIOR 4 TERRA + KIT POSV. Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA SENIOR 4 BIANCO + KIT POSV.;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA SENIOR 4 BIANCO + KIT POSV. Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA SENIOR 4 BM + KIT POSV;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA SENIOR 4 BM + KIT POSV Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA SENIOR 4 GRIGIO + KIT POSV;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA SENIOR 4 GRIGIO + KIT POSV Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA SENIOR 4 NERO + KIT POSV.;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA SENIOR 4 NERO + KIT POSV. Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA VERO BIANCO + KIT POSV.;30;2026-12-01;2026-12-10;Promo Fiestas: 30 % de descuento
+PSA VERO BIANCO + KIT POSV. Plan canje;30;2026-12-01;2026-12-10;Promo Fiestas: 30 % de descuento
+PSA SENIOR BIANCO + KIT POSV. Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA C3 GRIGIO Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA DUO PIE BIANCO (SIN PURIFICADOR) Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA DUO SM BIANCO (SIN PURIFICADOR) Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA IONTRIX 3 Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA MINI BIANCO + KIT POSV. Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA MINI NERO + KIT POSV. Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA QUANTUM 2 BM BIANCO + KIT POSV. Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA QUANTUM 2 BM BIANCO + POSV. C/LAP Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA QUANTUM 2 SM BIANCO + KIT POSV. Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA QUANTUM 2 SM BIANCO + POSV. C/LAP Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA RINNOVA BIANCO C/KDF Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA RINNOVA BIANCO C/KDF-POLI Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA RINNOVA GRIGIO C/KDF Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA RINNOVA GRIGIO C/KDF-POLI Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA RINNOVA NERO C/KDF Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA RINNOVA NERO C/KDF-POLI C/CONC. S/F Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA RINNOVA NERO C/KDF-POLI Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA S-1000 2 BM BIANCO + POSV. Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA S-1000 2 SM BIANCO + POSV. Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA S-1000 2 SM NERO + POSV. Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA SENIK BM BIANCO + POSV. Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA SENIK SM BIANCO + POSV. Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA SODA BURBY BIANCO Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA SODA BURBY TERRA Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA OSMOSIS ROPOT Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA OSMOSIS ROTECH BM UV Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA OSMOSIS ROTECH SM UV Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+PSA AIRPURIFIER 220V Plan canje;10;2026-12-01;2026-12-10;Promo Fiestas: 10 % de descuento
+NININA 500 CC - ACEITE OLIVA VIRGEN EXTRA;25;2026-12-01;2026-12-10;Promo Fiestas: 25 % de descuento
 
 # Formato: Nombre exacto del producto (como en la lista de PSA);Descuento %;Desde;Hasta (inclusive);Texto para el presupuesto
 # Una línea por producto. Si un producto está en dos promos a la vez, se aplica el mayor descuento.
 # Las promos valen también para la compra del distribuidor (simulador, Lista de precios, Opciones de ingreso). Los PB no cambian.
-# Promo vigente: Black Days - 7 % en PSA Senior 4 Nero y PSA S-1000 2 Nero (SM: no hay S-1000 2 BM Nero), normal y canje,
-#   del viernes 27 al sábado 28/11/2026.
-# (Se sacaron las promos del 09/11 al 15/11, ya vencidas.)
+# Promo vigente: Promo Fiestas, del martes 1° al jueves 10/12/2026. Los descuentos no son acumulables:
+#   - PSA Vero: 30 %, normal y canje.
+#   - PSA Senior 4: 10 %, SM y BM, normal y canje, en todos los colores.
+#   - Todos los productos de canje: 10 % (el Senior 4 y el Vero canje, con el suyo: no se suman).
+#   - Aceite de oliva Ninina 500 cc: 25 %.
+#   Nombres tal cual están en la lista de la app (Lista.pdf del 9/9): incluye los que ya no figuran en la lista de diciembre
+#   (Senior 4 Terra, Rinnova, Burby Terra, Quantum C/LAP): si no se venden, la línea no molesta.
+# Dudas: PSA C3 GRIGIO Plan canje: en la lista sugerida tiene 10 % y en la lista al DIP no (el costo del distribuidor
+#   queda igual). La app aplica el 10 % a los dos: el precio al cliente da bien y el costo en el simulador queda 10 % más bajo.
+# (Se sacaron las promos Black Days del 27 y 28/11, ya vencidas.)
