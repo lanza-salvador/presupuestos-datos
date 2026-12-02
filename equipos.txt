@@ -32,7 +32,8 @@ PSA SENIK;PSA SENIK + POSV.;Purificador;8000;18;18;Reduce el arsénico presente 
 PSA C3;PSA C3;Purificador;?;?;?;
 PSA IONTRIX 3;PSA IONTRIX 3;Purificador;?;?;?;
 PSA POLI 2;PSA POLI 2;Purificador;?;?;?;
-PSA DUO PIE;PSA DUO DE PIE (sin purificador);Dispenser;?;?;24;Agua fría (4 °C) y caliente (84 °C) para beber y cocinar, más de 2 litros en forma continua. Altura cómoda para servir y manijas para moverlo. Protección para niños y sensor de derrame.
+PSA DUO PIE;PSA DUO DE PIE (sin purificador);Dispenser;?;?;24;Agua fría y caliente para beber y cocinar. Mayor caudal: más de 2 litros de agua en forma continua. Cómodo: altura pensada para servir y manijas para moverlo. Seguro: protección para niños en el agua caliente y sensor de derrame.
+PSA DUO SM;PSA DUO SM (sin purificador);Dispenser;?;?;24;Agua fría y caliente para beber y cocinar. Mayor caudal: más de 2 litros de agua en forma continua. Cómodo: bandeja removible para llenar tus recipientes. Seguro: protección para niños en el agua caliente y sensor de derrame.
 PSA DUO SM;PSA DUO SM (sin purificador);Dispenser;?;?;24;Agua fría (4 °C) y caliente (84 °C) para beber y cocinar, más de 2 litros en forma continua. Compacto para la mesada, con bandeja removible. Protección para niños y sensor de derrame.
 PSA STOPPER;PSA STOPPER;Prefiltro;?;?;6;Retiene partículas gruesas en suspensión: arena, arcilla, tierra, óxido, algas y restos de cañería.
 PSA OSMOSIS ROPOT;PSA ÓSMOSIS ROPOT;Ósmosis inversa;?;?;36;Reduce más de un contaminante a la vez mediante ósmosis inversa, carbón activado y prefiltro. Portátil.
