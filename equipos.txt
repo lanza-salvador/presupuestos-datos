@@ -52,3 +52,4 @@ VIDEO;PSA AIRPURIFIER;https://youtu.be/zSLVEdH_RI8;Purificador de aire
 VIDEO;PSA SODA BURBY;https://youtu.be/f4POVxDDM9A;Soda Burby (gasificador de agua)
 VIDEO;GRIFERÍA PSA BM;https://youtu.be/ybOaqvib3dw;Grifería PSA BM
 VIDEO;PSA DOMUS;https://youtu.be/Qu-_MbgQY5E;Domus (ablandador automático de agua)
+COMBINAR;PSA DUO;PSA SENIOR 4 BM;PSA S-1000 2 BM;PSA QUANTUM 2 BM;PSA SENIK BM
